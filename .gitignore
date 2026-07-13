@@ -1,0 +1,4 @@
+/bin/
+*.exe
+marketplace
+.DS_Store
